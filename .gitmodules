@@ -1,0 +1,3 @@
+[submodule "my-documents"]
+	path = my-documents
+	url = https://github.com/malaganguo/my-documents.git
